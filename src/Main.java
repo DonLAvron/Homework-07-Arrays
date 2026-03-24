@@ -64,21 +64,13 @@ public class Main {
         }
 
         System.out.println("\n Задача 4");
+        // Цикл для проверки
         for (int index = 0; index < numbers.length; index++) {
-            // Цикл для проверки
             if (numbers[index] % 2 != 0) { // Проверяем: число нечётное?
-                numbers[index] = numbers[index] + 1; // Если да — прибавляем 1, делаем чётным
-            }// Если число уже чётное — ничего не делаем
+                numbers[index] = numbers[index] + 1; // Если да — прибавляем 1, делаем чётным...
+            }//...если число уже чётное — ничего не делаем
         }
-        //Цикл для вывода. Печатаем преобразованный массив
-        for (int index = 0; index < numbers.length; index++) {
-            if (index == numbers.length - 1) {
-                System.out.print(numbers[index]);
-                break;
-            }
-            System.out.print(numbers[index] + ", ");
-        }
-
+        System.out.println(Arrays.toString(numbers)); // Вывод
 
     }
 }
